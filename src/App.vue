@@ -31,14 +31,17 @@ export default {
 
 <style>
 body {
-  background-color: rgb(16, 19, 45);
+  background-color: rgb(27, 27, 35);
+}
+
+section {
+  scroll-margin-top: 90px;
 }
 
 #appContent {
-  font-family: "Ubuntu";
-  background-color: rgb(16, 19, 45);
+  font-family: "Source Sans 3", sans-serif;
+  background-color: rgb(27, 27, 35);
   color: rgb(188, 199, 215);
-  overflow-x: hidden;
   transition: 0.1s ease-in-out;
   font-size: 80%;
 }
@@ -152,6 +155,11 @@ a {
   display: none;
 }
 
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+}
+
 @media (max-width: 576px) {
   .mb-6 {
     margin-bottom: 3.5rem !important;
@@ -163,4 +171,42 @@ a {
     font-size: 100%;
   }
 }
+
+a.underline-hover-effect {
+  text-decoration: none;
+}
+
+.underline-hover-effect {
+  display: inline-block;
+  padding-bottom: 0.25rem;
+  position: relative;
+}
+
+.underline-hover-effect::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;    
+  background-color: #38b6ff;
+  transition: width 0.25s ease-out;
+}
+
+.underline-hover-effect:hover::before {
+  width: 100%;
+}
+
+.nav-link {
+  transition: color 0.3s ease-in-out;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.nav-link:hover {
+  color: #38b6ff !important;
+}
+
 </style>

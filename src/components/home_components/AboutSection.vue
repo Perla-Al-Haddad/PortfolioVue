@@ -1,74 +1,94 @@
 <template>
-  <section class="container pt-5" id="about">
-    <div class="row">
-      <div class="col-12 col-md-6">
-        <NameCard />
+  <section
+    class="container pt-5" style="min-height: 90vh;"
+    id="about"
+  >
+    <div
+      class="d-flex flex-column flex-md-row align-items-center justify-content-center h-100 gap-4 gap-md-5"
+    >
+      <div class="about-text flex-grow-1 w-100">
+        <h1 class="display-1 mb-3" style="font-weight: 900;">
+          Perla Alhaddad
+        </h1>
+
+        <ul class="list-unstyled fs-5 fw-light text-gray">
+          <li>Software Engineer</li>
+          <li>Computer Graphics Graduate Student</li>
+          <li>Université de Limoges</li>
+        </ul>
+
+        <div
+          class="fs-5 d-flex flex-column flex-sm-row gap-3 justify-content-between align-items-sm-center mb-4"
+        >
+          <a
+            class="text-decoration-none"
+            href="mailto:perlaalhaddad@gmail.com"
+          >
+            perlaalhaddad@gmail.com
+          </a>
+
+          <ul
+            class="list-unstyled d-flex gap-3 mb-0 align-items-center"
+          >
+            <li class="accounts-links">
+              <a
+                class="text-light"
+                target="_blank"
+                href="https://github.com/Perla-Al-Haddad"
+              >
+                <font-awesome-icon
+                  class="fa-2xl"
+                  icon="fa-brands fa-github"
+                />
+              </a>
+            </li>
+
+            <li class="accounts-links">
+              <a
+                class="text-light"
+                target="_blank"
+                href="https://lb.linkedin.com/in/perla-al-haddad-092880242"
+              >
+                <font-awesome-icon
+                  class="fa-2xl"
+                  icon="fa-brands fa-linkedin"
+                />
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <p class="fs-5">
+          I am a master's student in Computer Graphics at the University of
+          Limoges and a software engineer with experience in GPU programming,
+          real-time rendering, and numerical simulation.
+        </p>
       </div>
-      <div class="mb-6 col-12 col-md-6 position-relative">
-        <svg
-          class="position-absolute hexagon"
-          style="transform: rotate(15deg); top: 45px; right: 0px; opacity: 0.2"
-          xmlns="http://www.w3.org/2000/svg"
-          width="200px"
-          height="200px"
-          viewBox="0 0 24 24"
-          fill="none"
-        >
-          <path
-            fill-rule="evenodd"
-            clip-rule="evenodd"
-            d="M12 19.1603L18.2009 15.5802L18.2009 8.41988L12 4.83975L5.79898 8.41988L5.79898 15.5801L12 19.1603ZM4.29898 16.4462L12 20.8923L19.7009 16.4462L19.7009 7.55386L12 3.1077L4.29898 7.55386L4.29898 16.4462Z"
-          />
-        </svg>
 
-        <svg
-          class="position-absolute hexagon"
-          style="transform: rotate(15deg); top: 100px; right: 0px; opacity: 0.1"
-          xmlns="http://www.w3.org/2000/svg"
-          width="150px"
-          height="150px"
-          viewBox="0 0 24 24"
-          fill="none"
-        >
-          <path
-            fill-rule="evenodd"
-            clip-rule="evenodd"
-            d="M12 19.1603L18.2009 15.5802L18.2009 8.41988L12 4.83975L5.79898 8.41988L5.79898 15.5801L12 19.1603ZM4.29898 16.4462L12 20.8923L19.7009 16.4462L19.7009 7.55386L12 3.1077L4.29898 7.55386L4.29898 16.4462Z"
-          />
-        </svg>
-
-        <h5 class="fw-bolder mb-4 text-dark">About</h5>
-        <!--<hr>-->
-
-        <p class="text-gray">
-          As a <span class="highlight-text">full stack web developer</span>, I
-          am dedicated to crafting elegant products with a focus on top-tier
-          <span class="highlight-text">code design</span> and
-          <span class="highlight-text">performance</span>.
-        </p>
-        <p class="text-gray">
-          I specialize in seamless user experiences, backed by
-          <span class="highlight-text">adaptable</span>,
-          <span class="highlight-text">efficient</span>
-          code.
-        </p>
-        <p class="text-gray">
-          With a constant drive to <span class="highlight-text">learn</span> and
-          <span class="highlight-text">adapt</span>, I stay up-to-date with the
-          latest tech trends to bring fresh innovation to my work.
-        </p>
+      <div class="about-video flex-grow-1 w-100">
+        <video
+          :src="lbmVideo"
+          autoplay
+          muted
+          loop
+          playsinline
+          style="width: 100%; max-height: 70vh; object-fit: contain;"
+        ></video>
       </div>
     </div>
   </section>
 </template>
 
 <script>
-import NameCard from "./about/NameCard.vue";
+import lbmVideo from "@/assets/images/LBM Sim.mp4";
 
 export default {
   name: "AboutSection",
-  components: {
-    NameCard,
+
+  data() {
+    return {
+      lbmVideo,
+    };
   },
 };
 </script>

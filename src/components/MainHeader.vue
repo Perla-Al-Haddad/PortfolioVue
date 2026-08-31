@@ -1,9 +1,9 @@
 <template>
   <header>
-    <nav class="navbar navbar-expand-lg pt-4">
+    <nav class="navbar navbar-expand-lg">
       <div class="container">
         <a class="navbar-brand" href="/PortfolioVue/"
-          ><img src="../assets/images/pal.png" width="65" alt=""
+          ><img src="../assets/images/pal.png" width="50" alt=""
         /></a>
         <button
           class="navbar-toggler bg-transparent border-0"
@@ -27,7 +27,7 @@
             >
               <a
                 v-if="link.type == 'link'"
-                class="nav-link text-gray"
+                class="nav-link text-gray underline-hover-effect"
                 @click="handleNavClick(link.id)"
                 >{{ link.name }}</a
               >
@@ -83,6 +83,12 @@
                   </a>
                 </li>
               </ul>
+              <RouterLink v-else-if="link.type == 'page'"
+              :to="link.url"
+              class="nav-link text-gray underline-hover-effect"
+              >
+                {{ link.name }}
+              </RouterLink>
             </li>
 
             <ThemeToggleButton
@@ -112,19 +118,24 @@ export default {
           type: "link",
         },
         {
-          name: "Experience",
-          id: "experience",
-          type: "link",
-        },
-        {
           name: "Projects",
           id: "projects",
           type: "link",
         },
         {
-          name: "Contact",
-          id: "contact",
+          name: "Experience",
+          id: "experience",
           type: "link",
+        },
+        {
+          name: "Education",
+          id: "education",
+          type: "link",
+        },
+        {
+          name: "Gallery",
+          type: "page",
+          url: "/gallery",
         },
       ],
     };
@@ -145,6 +156,13 @@ export default {
 </script>
 
 <style scoped>
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgb(27, 27, 35);
+}
+
 .animate {
   animation-duration: 0.3s;
   -webkit-animation-duration: 0.3s;
@@ -211,31 +229,4 @@ export default {
 .dropdown-menu {
   text-align: center !important;
 }
-
-a.underline-hover-effect {
-  text-decoration: none;
-}
-
-.underline-hover-effect {
-  display: inline-block;
-  padding-bottom: 0.25rem;
-  /* defines the space between text and underline */
-  position: relative;
-}
-
-.underline-hover-effect::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -4px;
-  width: 0;
-  height: 2px;    
-  background-color: #38b6ff;
-  transition: width 0.25s ease-out;
-}
-
-.underline-hover-effect:hover::before {
-  width: 100%;
-}
-
 </style>

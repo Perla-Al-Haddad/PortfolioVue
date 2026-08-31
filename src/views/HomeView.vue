@@ -1,15 +1,15 @@
 <template>
   <AboutSection />
-  <ExperienceSection />
   <ProjectSection />
-  <ContactSection />
+  <ExperienceSection />
+  <EducationSection />
 </template>
 
 <script>
 import AboutSection from "../components/home_components/AboutSection.vue";
 import ExperienceSection from "../components/home_components/ExperienceSection.vue";
 import ProjectSection from "../components/home_components/ProjectSection.vue";
-import ContactSection from "../components/home_components/ContactSection.vue";
+import EducationSection from "../components/home_components/EducationSection.vue";
 
 export default {
   name: "HomeView",
@@ -17,7 +17,7 @@ export default {
     AboutSection,
     ExperienceSection,
     ProjectSection,
-    ContactSection,
+    EducationSection,
   },
 };
 </script>

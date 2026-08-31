@@ -3,6 +3,8 @@ import { createRouter, createWebHashHistory } from "vue-router"
 import ComingSoon from "../views/ComingSoon"
 import HomeView from "../views/HomeView"
 import SiriProject from "../views/projects/SiriProject"
+import LBMProject from "../views/projects/LBMProject"
+import GalleryView from "../views/GalleryView"
 
 const routes = [
     {
@@ -19,6 +21,16 @@ const routes = [
         path: "/projects/siri",
         name: "SiriProject",
         component: SiriProject
+    },
+    {
+        path: "/projects/lbm",
+        name: "LBMProject",
+        component: LBMProject
+    },
+    {
+        path: "/gallery",
+        name: "GalleryView",
+        component: GalleryView
     }
 ]
 
@@ -37,6 +49,10 @@ const router = createRouter({
                 }, 100);
             });
         }
+        return {
+            top: 0,
+            behavior: "smooth",
+        };
     }
 })
 
