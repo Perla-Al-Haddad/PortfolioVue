@@ -117,6 +117,10 @@ a {
   font-size: 0.9rem !important;
 }
 
+#appContent.light header {
+  background-color: #f6fcff !important;
+}
+
 #appContent.light {
   background-color: #f6fcff;
   color: rgb(76, 79, 133);

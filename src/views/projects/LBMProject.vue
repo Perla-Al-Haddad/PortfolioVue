@@ -131,7 +131,7 @@
 
                     <p class="text-gray mt-4">
                         One of the challenges was parallelizing the bubble detection and
-                        tracking algorithm. We ultimately used NVIDIA's CCL HA64
+                        tracking algorithm. We ultimately used NVIDIA's CCL HA4
                         connected-component labeling approach to efficiently identify
                         and track the bubbles on the GPU.
                     </p>
@@ -142,7 +142,8 @@
 
                     <p class="text-gray">
                         We later moved the simulation to three dimensions, developing
-                        the implementation in C++ with OpenGL for visualization.
+                        the implementation in C++ with OpenGL for visualization and CUDA for GPU acceleration.
+                        The ceramic structure was loaded from an OpenVDB file that was constructed from scans of a real-world ceramic object. 
                     </p>
 
                     <div class="row g-4 mt-2">
