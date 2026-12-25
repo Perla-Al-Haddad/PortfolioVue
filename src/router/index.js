@@ -4,6 +4,7 @@ import ComingSoon from "../views/ComingSoon"
 import HomeView from "../views/HomeView"
 import SiriProject from "../views/projects/SiriProject"
 import LBMProject from "../views/projects/LBMProject"
+import ErosionProject from "../views/projects/ErosionProject"
 import GalleryView from "../views/GalleryView"
 
 const routes = [
@@ -26,6 +27,12 @@ const routes = [
         path: "/projects/lbm",
         name: "LBMProject",
         component: LBMProject
+    },
+    {
+        path: "/projects/erosion",
+        name: "ErosionProject",
+        component: ErosionProject,
+        meta: { hideNavigation: true }
     },
     {
         path: "/gallery",

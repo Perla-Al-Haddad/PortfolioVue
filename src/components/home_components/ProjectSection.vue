@@ -77,6 +77,16 @@ import siriImage1 from "@/assets/images/siri_wall.webp";
 import siriImage2 from "@/assets/images/siri_shoe.webp";
 import superresolutionImage1 from "@/assets/images/superresolution.png";
 
+import erosionImage1 from "@/assets/images/5_sediment_deposits_final_result.png";
+import erosionImage2 from "@/assets/images/6_desert_terrain_with_teta_20.png";
+import erosionImage3 from "@/assets/images/7_01_guass_uplift_test.png";
+import erosionImage4 from "@/assets/images/7_02_guass_uplift_test_net_erosion_debris.png";
+import erosionVideo1 from "@/assets/images/erosionVideo.mp4";
+
+import SMWVideo1 from "@/assets/images/DonutPlains1.mp4";
+import SMWVideo2 from "@/assets/images/YoshiIsland1.mp4";
+import SMWVideo3 from "@/assets/images/YoshiIsland2Validation.mp4";
+
 export default {
   name: "ProjectsSection",
 
@@ -113,6 +123,51 @@ export default {
             "GLSL",
             "NVIDIA Warp",
             "OpenVDB",
+          ],
+        },
+
+        {
+          name: "Real-Time Mountain Erosion Simulation",
+
+          description:
+            "A photogrammetry project involving the reconstruction of a real-world object into a 3D model using RealityScan, Blender, and Three.js.",
+
+          url: "/projects/erosion",
+
+          media: [
+            { type: "video", src: erosionVideo1 },
+            { type: "image", src: erosionImage1 },
+            { type: "image", src: erosionImage2 },
+            { type: "image", src: erosionImage3 },
+            { type: "image", src: erosionImage4 },
+          ],
+
+          skills: [
+            "Three.js",
+            "WebGPU",
+            "TSL",
+          ],
+        },
+
+        {
+          name: "SMW Deep Learning Model Training",
+
+          description:
+            "A photogrammetry project involving the reconstruction of a real-world object into a 3D model using RealityScan, Blender, and Three.js.",
+
+          url: "/coming-soon",
+
+          media: [
+            { type: "video", src: SMWVideo1 },
+            { type: "video", src: SMWVideo2 },
+            { type: "video", src: SMWVideo3 },
+          ],
+
+          skills: [
+            "PyTorch",
+            "Gymnasium",
+            "PPO",
+            "Python",
           ],
         },
 

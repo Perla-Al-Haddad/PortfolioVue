@@ -1,8 +1,15 @@
 <template>
   <div id="appContent" :class="{ light: isLightMode }">
-    <MainHeader @toggle-light-mode="toggleIsLightMode()" />
+    <MainHeader 
+      v-if="!$route.meta.hideNavigation" 
+      @toggle-light-mode="toggleIsLightMode()" 
+    />
+    
     <router-view></router-view>
-    <MainFooter />
+    
+    <MainFooter 
+      v-if="!$route.meta.hideNavigation" 
+    />
   </div>
 </template>
 

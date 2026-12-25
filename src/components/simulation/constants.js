@@ -1,0 +1,34 @@
+export const GRID_RES = (64 * 4) - 1;
+export const MAP_RES = 512;
+export const VERTEX_COUNT = GRID_RES + 1;
+export const DOMAIN_M = 4000;
+export const DX = DOMAIN_M / GRID_RES;
+export const SCENE_SIZE = 60;
+export const VIS = SCENE_SIZE / DOMAIN_M;
+export const DT = 250;
+export const U_MAX = 0.001;
+export const SUBSTEPS = 1;
+export const SECONDS_PER_YEAR = 365 * 86400;
+
+export const SAMPLE_RATIO = 0.5;
+export const PARTICLE_COUNT = Math.floor(VERTEX_COUNT * VERTEX_COUNT * SAMPLE_RATIO);
+export const BETA_FILTER = 0.1;
+export const FIXED_ONE = 1073741824;
+
+export const GRAVITY = 9.81;
+export const DEBRIS_DENSITY = 2500;
+export const WATER_DENSITY = 1000;
+export const TETA = 37;
+export const FRICTION_FACTOR = 0.06;
+export const FLUVIAL_EROSION_EXPONENT = 2;
+export const FLUVIAL_SUSPENSION_COEFFICIENT = 4.5e-8;
+export const LANDSLIDE_SUSPENSION_RATE = 0.025;
+export const FLUVIAL_DEPOSITION_COEFFICIENT = 0.05;
+export const DEBRIS_SUSPENSION_RATE = 0.01;
+export const DEBRIS_DEPOSITION_RATE = 0.05;
+export const PRECIPITATION_RATE = 1;
+export const EVAPOTRANSPIRATION_RATE = 0.0005;
+export const DEBRIS_SURFACE_YIELF_STRESS = 2e-6;
+export const DYNAMIC_VISCOSITY_FLUVIAL = 0.001;
+export const DYNAMIC_VISCOSITY_DEBRIS = 0.004;
+export const FRICTION_DEPTH_FLOOR = 0.01;

@@ -1,6 +1,6 @@
 <template>
   <section
-    class="container pt-5" style="min-height: 90vh;"
+    class="container pt-5 mt-5" style="min-height: 90vh;"
     id="about"
   >
     <div
@@ -12,7 +12,7 @@
         </h1>
 
         <ul class="list-unstyled fs-5 fw-light text-gray">
-          <li>Software Engineer</li>
+          <li>Graphics Software Developer</li>
           <li>Computer Graphics Graduate Student</li>
           <li>Université de Limoges</li>
         </ul>
@@ -60,7 +60,7 @@
 
         <p class="fs-5">
           I am a master's student in Computer Graphics at the University of
-          Limoges and a software engineer with experience in GPU programming,
+          Limoges and a software developer with experience in GPU programming,
           real-time rendering, and numerical simulation.
         </p>
       </div>
