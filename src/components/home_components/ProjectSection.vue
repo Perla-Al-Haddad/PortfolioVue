@@ -130,7 +130,7 @@ export default {
           name: "Real-Time Mountain Erosion Simulation",
 
           description:
-            "A photogrammetry project involving the reconstruction of a real-world object into a 3D model using RealityScan, Blender, and Three.js.",
+            "An interactive, GPU-accelerated mountain erosion simulation running in the browser with Three.js, WebGPU, and Three.js Shading Language (TSL).",
 
           url: "/projects/erosion",
 
@@ -153,7 +153,7 @@ export default {
           name: "SMW Deep Learning Model Training",
 
           description:
-            "A photogrammetry project involving the reconstruction of a real-world object into a 3D model using RealityScan, Blender, and Three.js.",
+            "A reinforcement learning agent trained to play Super Mario World using Proximal Policy Optimization (PPO), built with Python, PyTorch, and Gymnasium.",
 
           url: "/coming-soon",
 
